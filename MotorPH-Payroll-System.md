@@ -6,12 +6,13 @@ The MotorPH Payroll System modernizes the payroll management experience for Moto
 
 The MotorPH Payroll System caters to distinct user roles, each with specific functionalities tailored to their responsibilities within the organization. These roles ensure efficient navigation and utilization of the system's features. Below are the user roles:
 
-    a. Employee:
+
+    a. Employee
 * Accesses the Employee Dashboard for recent activities, announcements, and company articles.
 * Manages attendance through the Attendance Tab, including logging time in/out and viewing leave credits.
 * Views payroll details and submits requests via the Payroll and Requests Tabs, respectively.
 
-    b. HR Staff:
+    b. HR Staff
 * Manages employee information, including adding, viewing, editing, and deleting employee records.
 * Handles employee requests and accesses HR-related functionalities such as viewing and editing employee information and processing requests.
 
