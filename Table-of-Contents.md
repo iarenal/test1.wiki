@@ -1,1 +1,1 @@
-[Introduction](https://github.com/iarenal/test1/wiki/MotorPH-Payroll-System#introduction)
+1. [Introduction](https://github.com/iarenal/test1/wiki/MotorPH-Payroll-System#introduction)
